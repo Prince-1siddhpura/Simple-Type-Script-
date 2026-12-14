@@ -1,0 +1,2 @@
+# Simple-Type-Script-
+tutorial
